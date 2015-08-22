@@ -46,6 +46,9 @@ http://wpilib.screenstepslive.com/s/4485/m/13503/l/144150-installing-the-frc-201
 1. Download Update (probably need to create an NI account)
 1. Run download, enter serial number (probably in Kit of Parts?)
 
+**SERIAL KEYS**
+  - [[Serial|serial]]
+
 #### Setting Up Driver Station
 
 http://wpilib.screenstepslive.com/s/4485/m/13503/l/144976-frc-driver-station-software
@@ -119,4 +122,4 @@ Should be instructions, but:
 1. Switch to correct mode, type in team number (don’t need to enter a passkey), press configure
 1. You did it! You might want to make sure the bridge stays in this mode for the duration of the competition - if you want to use the bridge again later, you have to switch it back (see previous directions)
 
-- Justin Lin 
+- Justin Lin
