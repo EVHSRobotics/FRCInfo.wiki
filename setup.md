@@ -99,7 +99,7 @@ http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-f
   ```
 C:\Program Files\National Instruments\LabVIEW 2013\project\FRC Bridge Tool
   ```
-  
+
   (It’s installed in the NI FRC Update)
 1. Select LAN for the network interface
 1. Follow instructions on the tool
@@ -118,3 +118,5 @@ Should be instructions, but:
 1. Plug the bridge in (power and ethernet), follow instructions on screen
 1. Switch to correct mode, type in team number (don’t need to enter a passkey), press configure
 1. You did it! You might want to make sure the bridge stays in this mode for the duration of the competition - if you want to use the bridge again later, you have to switch it back (see previous directions)
+
+- Justin Lin 
