@@ -36,13 +36,18 @@ http://wpilib.screenstepslive.com/s/4485/m/13809/l/241857-getting-your-robot-to-
 You can also manually control motors
 
 ###### Arcade
+
   - Set motors to all move forward / reverse based on y-val
   - Set motors to all turn in one direction based on x-val
+
 ###### Tank
+
   - Set one side of motors based on input (y-val) of 1st joystick
   - Set other side based on input (y-val) of 2nd joystick
   - May need to invert one side - otherwise you go in circles
+
 ###### Mecanum
+
 https://docs.google.com/document/d/1Q__OHvdkuQ35V7JqCmvYrhpe9gd8cOO5cYc33ZxEvqM/edit?usp=sharing
 
 ## Commands
@@ -114,3 +119,5 @@ http://wpilib.screenstepslive.com/s/4485/m/13809/l/241866-operating-pneumatic-cy
 Optional for greater control over robot (otherwise runs automatically)
 Still need to have one though
 http://wpilib.screenstepslive.com/s/4485/m/13809/l/241865-operating-a-compressor-for-pneumatics
+
+- Justin Lin
