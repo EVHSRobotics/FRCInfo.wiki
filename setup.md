@@ -85,14 +85,20 @@ http://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-t
 1. Might need to create oracle account
 1. Continue clicking buttons and doing what the link tells you
 
-## Setting Up Bridge for Internal Testing (NOTE: This is different from competition)
+## Setting Up Bridge for Internal Testing
+
+**NOTE:** This is different from competition 
 
 http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-for-home-use
 
 1. Install JRE (Java Runtime Environment) if you have not
 1. Disconnect all other ethernet cables, disconnect from wireless.
 1. With ethernet cables, plug the cRIO into the bridge and the bridge into your computer.
-1. Open up the FRC Bridge Configuration Utility ( C:\\Program Files\\National Instruments\\LabVIEW 2013\\project\\FRC Bridge Tool) (It’s installed in the NI FRC Update)
+1. Open up the FRC Bridge Configuration Utility
+  ```
+C:\\Program Files\\National Instruments\\LabVIEW 2013\\project\\FRC Bridge Tool
+  ```
+  (It’s installed in the NI FRC Update)
 1. Select LAN for the network interface
 1. Follow instructions on the tool
 1. Put in team number, password if desired, select DAP1522REVB, select operating mode (2.4 GHz).
