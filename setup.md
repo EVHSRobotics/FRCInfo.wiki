@@ -87,7 +87,7 @@ http://wpilib.screenstepslive.com/s/4485/m/13503/l/288822-installing-java-8-on-t
 
 ## Setting Up Bridge for Internal Testing
 
-**NOTE:** This is different from competition 
+**NOTE:** This is different from competition
 
 http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-for-home-use
 
@@ -95,9 +95,11 @@ http://wpilib.screenstepslive.com/s/3120/m/8559/l/91405-programming-your-radio-f
 1. Disconnect all other ethernet cables, disconnect from wireless.
 1. With ethernet cables, plug the cRIO into the bridge and the bridge into your computer.
 1. Open up the FRC Bridge Configuration Utility
+
   ```
-C:\\Program Files\\National Instruments\\LabVIEW 2013\\project\\FRC Bridge Tool
+C:\Program Files\National Instruments\LabVIEW 2013\project\FRC Bridge Tool
   ```
+  
   (It’s installed in the NI FRC Update)
 1. Select LAN for the network interface
 1. Follow instructions on the tool
