@@ -1,7 +1,7 @@
 # Mecanum Drive
 
 1. Choose Way to Get Input Depending on Controller
-```
+  ```
 // pseudo-code for mecanum or omni,
 // with or without field-centric control (gyro)
 // first define your driver interface:
@@ -35,9 +35,9 @@ clockwise = (button1)? 0:X;
 temp = forward*cos(theta) - right*sin(theta);
 right = forward*sin(theta) + right*cos(theta);
 forward = temp;
-```
+  ```
 1. For Any Input:
-```
+  ```
 // now apply the inverse kinematic tranformation
 // to convert your vehicle motion command
 // to 4 wheel speed commands:
@@ -56,4 +56,4 @@ if (max>1)
 {front_left/=max; front_right/=max; rear_left/=max; rear_right/=max;}
 
 // you're done. send these four wheel commands to their respective wheels
-```
+  ```

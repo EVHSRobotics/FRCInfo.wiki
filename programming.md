@@ -48,7 +48,7 @@ You can also manually control motors
 
 ###### Mecanum
 
-[[Mecanum Drive|mecanum]]
+  - [[Mecanum Drive|mecanum]]
 
 ## Commands
 
